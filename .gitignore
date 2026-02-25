@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Codebase indexer artifacts
+.codebase/
+CODEBASE_INDEX.md
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# MCP config (project-specific paths)
+.mcp.json

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codebase-indexer"
+version = "3.0.0"
+description = "AI codebase indexer with dependency graphs, session memory, and MCP server."
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+graph = [
+    "tree-sitter>=0.22.0",
+    "tree-sitter-python>=0.23.0",
+    "tree-sitter-javascript>=0.21.0",
+    "tree-sitter-typescript>=0.21.0",
+]
+mcp = [
+    "mcp>=1.0.0",
+]
+
+[project.scripts]
+codebase-index = "codebase_indexer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
